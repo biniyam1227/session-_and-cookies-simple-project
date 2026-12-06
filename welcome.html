@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Dashboard</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .welcome-container {
+            background: white;
+            width: 500px;
+            padding: 50px 35px;
+            text-align: center;
+            border-radius: 18px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .icon {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #243b55;
+            margin-bottom: 15px;
+            font-size: 30px;
+        }
+
+        .message {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .success {
+            color: #16a34a;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .logout-btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #dc3545;
+            color: white;
+            padding: 13px 35px;
+            border-radius: 7px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .logout-btn:hover {
+            background: #a71d2a;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="welcome-container">
+
+        <div class="icon">🎉</div>
+
+        <h1>Welcome, Biniyam!</h1>
+
+        <p class="success">
+            ✓ Login Successful
+        </p>
+
+        <p class="message">
+            Congratulations! You have successfully logged
+            into your account. We are happy to have you here.
+            Enjoy your dashboard!
+        </p>
+
+        <a href="/logout" class="logout-btn">
+            Logout
+        </a>
+
+        <p class="footer">
+            Express.js Session Authentication System
+        </p>
+
+    </div>
+
+</body>
+</html>
